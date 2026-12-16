@@ -10,3 +10,10 @@ export KUBECONFIG="$HOME/.kube/config"
 
 # PATH additions
 export PATH="$HOME/.local/bin:$HOME/.runai/bin:$PATH"
+
+if [ -f "$SCRIPT_DIR/.env" ]; then
+    SCRIPT_DIR=$HOME/.dotfiles/shared
+    set -a
+    . "$SCRIPT_DIR/.env"
+    set +a
+fi

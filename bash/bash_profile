@@ -5,3 +5,13 @@ fi
 
 # Source user bashrc for interactive settings
 [ -f "$HOME/.bashrc" ] && source "$HOME/.bashrc"
+
+
+# Added by Antigravity CLI installer
+export PATH="/Users/luke/.local/bin:$PATH"
+
+# Added by LM Studio CLI (lms)
+export PATH="$PATH:/Users/luke/.lmstudio/bin"
+# End of LM Studio CLI section
+
+. "$HOME/.cargo/env"
